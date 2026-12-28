@@ -1,3 +1,4 @@
+```@raw html
 ---
 layout: home
 
@@ -27,3 +28,4 @@ features:
   - title: Time series
     details: If your are into stocks and time series check out <a href="https://nextjournal.com/lazarus/plotting-market-data-from-alphavantagejl-with-gnuplotjl" target="_blank">Plotting Market Data from AlphaVantage.jl with Gnuplot.jl.</a>
 ---
+```
