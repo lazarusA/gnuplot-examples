@@ -3,7 +3,8 @@ import { tabsMarkdownPlugin } from 'vitepress-plugin-tabs'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  base: '/gnuplot-examples/',
+  base: 'REPLACE_ME_DOCUMENTER_VITEPRESS', // filled in by DocumenterVitepress
+  outDir: 'REPLACE_ME_DOCUMENTER_VITEPRESS', // filled in by DocumenterVitepress
   title: "Gnuplot.jl examples",
   description: "A gallery collection",
   lastUpdated: true,

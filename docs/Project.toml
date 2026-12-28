@@ -7,3 +7,6 @@ Gnuplot = "dc211083-a33a-5b79-959f-2ff34033469d"
 Literate = "98b081ad-f1c9-55d3-8b20-4c87d4299306"
 Pkg = "44cfe95a-1eb2-52ea-b672-e2afdf69b78f"
 RDatasets = "ce6b1742-4840-55fa-b093-852dadbb1d8b"
+
+[compat]
+DocumenterVitepress = "=0.3.10"

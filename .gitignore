@@ -6,6 +6,6 @@ build
 
 docs/docs
 docs/site
-docs/.vitepress/dist
-docs/.vitepress/cache
+docs/src/examples/2d
+docs/src/examples/3d
 node_modules

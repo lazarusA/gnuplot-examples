@@ -11,7 +11,7 @@ end;
 
 U = LinRange(-pi, pi, 100)
 V = LinRange(-pi, pi, 20)
-@gsp :- "unset key" "unset xtics" "unset ytics" "unset ztics"
+@gsp "unset key" "unset xtics" "unset ytics" "unset ztics"
 @gsp :- "set border 0" "set view 60, 30, 1.5, 0.9"
 @gsp :- """set cbtics format "{/*2.0 %h}"""
 @gsp :- """set cbtics textcolor rgb "#8c8c8c"""
